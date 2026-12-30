@@ -2,7 +2,11 @@
 
 **Version-pinned workshop:** `fastapi==0.141.1` · **Practical project:** ContractGate · Local Dataset Quality API
 
-[Open notebook](fastapi-from-routing-to-production-patterns.ipynb) · [Kaggle notebook](https://www.kaggle.com/code/syedasimalishah/fastapi-from-routing-to-production-patterns) · [Interactive API tree](https://asimali004.github.io/ai-engineering-api-notebooks/fastapi.html) · [Offline HTML](api-tree.html) · [13-library hub](https://github.com/asimali004/ai-engineering-api-notebooks)
+[Open notebook](fastapi-from-routing-to-production-patterns.ipynb) · [Kaggle notebook](https://www.kaggle.com/code/syedasimalishah/fastapi-from-routing-to-production-patterns) · [Offline HTML](api-tree.html) · [13-library hub](https://github.com/asimali004/ai-engineering-api-notebooks)
+
+[![FastAPI API tree — click to explore](api-tree-preview.svg)](https://asimali004.github.io/ai-engineering-api-notebooks/fastapi.html)
+
+**[Launch the interactive API map](https://asimali004.github.io/ai-engineering-api-notebooks/fastapi.html)** — expand branches, search sections and inspect the learning tree.
 
 ## What is inside?
 
